@@ -5,7 +5,8 @@ import MemoryModal from './components/MemoryModal.jsx';
 import Letter from './components/Letter.jsx';
 import MusicToggle from './components/MusicToggle.jsx';
 import Petals from './components/Petals.jsx';
-import useAmbientMusic from './hooks/useAmbientMusic.js';
+import usePageMusic from './hooks/usePageMusic.js';
+import useStoredSong from './hooks/useStoredSong.js';
 
 const STORAGE_KEY = 'louciana-primer-mes-v1';
 const TOTAL = memories.length;
@@ -35,7 +36,11 @@ function HeartIcon() {
 export default function App() {
   const [opened, setOpened] = useState(loadOpened);
   const [active, setActive] = useState(null);
-  const { playing, toggle } = useAmbientMusic();
+  const storedSong = useStoredSong();
+  const customTrack = storedSong.song
+    ? { url: storedSong.url, name: storedSong.song.name }
+    : null;
+  const { audioRef, playing, toggle, trackName } = usePageMusic(customTrack);
 
   useEffect(() => {
     try {
@@ -78,7 +83,13 @@ export default function App() {
       <div className="grain" aria-hidden="true" />
       <Petals />
 
-      <MusicToggle playing={playing} onToggle={toggle} />
+      <audio ref={audioRef} loop preload="metadata" hidden />
+
+      <MusicToggle
+        playing={playing}
+        onToggle={toggle}
+        trackName={trackName}
+      />
 
       <header className="hero">
         <p className="hero-eyebrow">
@@ -241,7 +252,17 @@ export default function App() {
           )}
         </section>
 
-        <Letter />
+        <Letter
+          music={{
+            song: storedSong.song,
+            busy: storedSong.busy,
+            error: storedSong.error,
+            saveSong: storedSong.saveSong,
+            clearSong: storedSong.clearSong,
+            playing,
+            onToggleMusic: toggle,
+          }}
+        />
       </main>
 
       <footer className="site-footer">

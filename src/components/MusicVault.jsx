@@ -1,5 +1,4 @@
 import { useRef } from 'react';
-import useStoredSong from '../hooks/useStoredSong.js';
 
 function NoteIcon() {
   return (
@@ -19,8 +18,15 @@ function formatSize(bytes) {
     : `${Math.max(1, Math.round(bytes / 1024))} KB`;
 }
 
-export default function MusicVault() {
-  const { song, url, busy, error, saveSong, clearSong } = useStoredSong();
+export default function MusicVault({
+  song,
+  busy,
+  error,
+  saveSong,
+  clearSong,
+  playing,
+  onToggleMusic,
+}) {
   const inputRef = useRef(null);
 
   const pick = () => inputRef.current?.click();
@@ -33,13 +39,13 @@ export default function MusicVault() {
           Nuestra <span className="serif-italic">canción</span>
         </h2>
         <p className="section-copy">
-          Sube aquí la canción que quieras que suene en este calendario. Se queda
-          guardada en este dispositivo para que puedas volver a escucharla cuando
-          quieras.
+          El calendario suena con “Vuelve”, de Anuel AA, de principio a fin. Si
+          quieres cambiar la banda sonora, sube aquí tu canción: se queda
+          guardada en este dispositivo y reemplaza a la original.
         </p>
       </div>
 
-      <div className={`music-card${song ? ' has-song' : ''}`}>
+      <div className="music-card">
         <input
           ref={inputRef}
           type="file"
@@ -52,19 +58,34 @@ export default function MusicVault() {
           }}
         />
 
-        {song ? (
-          <>
-            <div className="music-current">
-              <span className="music-icon" aria-hidden="true">
-                <NoteIcon />
-              </span>
-              <div className="music-meta">
-                <p className="music-name">{song.name}</p>
-                <p className="music-size">
-                  {formatSize(song.size)} · guardada en este dispositivo
-                </p>
-              </div>
-              <div className="music-actions">
+        <div className="music-current">
+          <span className="music-icon" aria-hidden="true">
+            <NoteIcon />
+          </span>
+          <div className="music-meta">
+            <p className="music-name">{song ? song.name : 'Vuelve'}</p>
+            <p className="music-size">
+              {song
+                ? `${formatSize(song.size)} · ${
+                    playing ? 'sonando ahora' : 'guardada en este dispositivo'
+                  }`
+                : `Anuel AA · ${
+                    playing ? 'sonando en toda la página' : 'suena en toda la página'
+                  }`}
+            </p>
+          </div>
+          <div className="music-actions">
+            <button
+              type="button"
+              className="music-btn"
+              data-music-control
+              aria-pressed={playing}
+              onClick={onToggleMusic}
+            >
+              {playing ? 'Pausar' : 'Reproducir'}
+            </button>
+            {song ? (
+              <>
                 <button
                   type="button"
                   className="music-btn"
@@ -81,36 +102,19 @@ export default function MusicVault() {
                 >
                   Quitar
                 </button>
-              </div>
-            </div>
-            {url && (
-              <audio
-                className="music-player"
-                controls
-                loop
-                preload="metadata"
-                src={url}
-              />
+              </>
+            ) : (
+              <button
+                type="button"
+                className="music-btn is-ghost"
+                onClick={pick}
+                disabled={busy}
+              >
+                {busy ? 'Guardando…' : 'Subir mi canción'}
+              </button>
             )}
-          </>
-        ) : (
-          <button
-            type="button"
-            className="music-dropzone"
-            onClick={pick}
-            disabled={busy}
-          >
-            <span className="music-icon" aria-hidden="true">
-              <NoteIcon />
-            </span>
-            <span className="music-dropzone-title">
-              {busy ? 'Guardando canción…' : 'Subir una canción'}
-            </span>
-            <span className="music-dropzone-hint">
-              MP3, M4A, WAV u OGG · se queda guardada solo en este navegador
-            </span>
-          </button>
-        )}
+          </div>
+        </div>
 
         {error && (
           <p className="music-error" role="alert">

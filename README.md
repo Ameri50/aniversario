@@ -10,10 +10,10 @@ mes con Lousiana: 20 fotos, un texto largo y música.
 - Modal con foto, título y dedicatoria para cada recuerdo.
 - Progreso guardado en el navegador (localStorage).
 - Carta larga del primer mes con acróstico del nombre, en diseño de papel y sello.
-- Sección **Nuestra canción** para subir un audio; queda guardado en el
-  navegador (IndexedDB) y sobrevive a recargas.
-- Música ambiente: usa `public/musica.mp3` si existe; si no, genera un ambiente
-  suave con Web Audio (sin archivos ni derechos de autor).
+- “Vuelve”, de Anuel AA, como música de la página: arranca con el primer toque,
+  suena en bucle en todas las secciones y se pausa desde el botón **Música**.
+- Sección **Nuestra canción** para subir otro audio; queda guardado en el
+  navegador (IndexedDB), reemplaza a la original y sobrevive a recargas.
 - Diseño responsive, animaciones suaves y soporte para `prefers-reduced-motion`.
 
 ## Cómo cambiar las 20 fotos
@@ -27,11 +27,13 @@ diseño.
 
 ## Música
 
+- La canción por defecto es `public/musica.mp3` (“Vuelve”, de Anuel AA). Se
+  reproduce en bucle en toda la página y arranca en el primer toque o clic
+  (los navegadores no permiten audio automático sin interacción). El botón
+  **Música**, fijo arriba a la derecha, pausa y reanuda.
 - **Nuestra canción**: al final de la carta, la sección permite subir un MP3,
-  M4A, WAV u OGG. El archivo se guarda en IndexedDB y se puede cambiar o quitar.
-- **Música ambiente**: coloca una canción en `public/musica.mp3` y el botón
-  **Música** la reproduce en loop. Si no existe, suena el ambiente generado en
-  el navegador.
+  M4A, WAV u OGG. El archivo se guarda en IndexedDB, reemplaza a la canción por
+  defecto y se puede cambiar o quitar.
 
 ## Desarrollo
 

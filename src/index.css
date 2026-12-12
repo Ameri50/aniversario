@@ -1287,38 +1287,6 @@ main {
   stroke-linejoin: round;
 }
 
-.music-dropzone {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  padding: 36px 22px;
-  border: 1px dashed rgba(240, 189, 196, 0.38);
-  border-radius: 18px;
-  background: transparent;
-  color: var(--cream);
-  cursor: pointer;
-  transition: border-color 0.3s, background 0.3s;
-}
-
-.music-dropzone:hover {
-  border-color: var(--rose);
-  background: rgba(240, 189, 196, 0.06);
-}
-
-.music-dropzone-title {
-  font-family: var(--serif);
-  font-size: 1.15rem;
-  letter-spacing: -0.01em;
-}
-
-.music-dropzone-hint {
-  font-size: 0.7rem;
-  letter-spacing: 0.06em;
-  color: var(--cream-muted);
-}
-
 .music-current {
   display: flex;
   align-items: center;
@@ -1380,16 +1348,15 @@ main {
   border-color: rgba(247, 239, 230, 0.4);
 }
 
-.music-btn:disabled,
-.music-dropzone:disabled {
-  opacity: 0.6;
-  cursor: default;
+.music-btn[aria-pressed='true'] {
+  background: rgba(240, 189, 196, 0.22);
+  border-color: var(--rose);
+  box-shadow: 0 0 18px rgba(240, 189, 196, 0.16);
 }
 
-.music-player {
-  width: 100%;
-  margin-top: 18px;
-  accent-color: var(--rose);
+.music-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
 }
 
 .music-error {
@@ -2011,10 +1978,6 @@ main {
 
   .music-actions .music-btn {
     flex: 1;
-  }
-
-  .music-dropzone {
-    padding: 28px 18px;
   }
 }
 

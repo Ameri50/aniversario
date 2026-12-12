@@ -1,7 +1,7 @@
 import { letter } from '../data/letter.js';
 import MusicVault from './MusicVault.jsx';
 
-export default function Letter() {
+export default function Letter({ music }) {
   return (
     <section className="letter-section" id="carta">
       <div className="section-heading">
@@ -67,7 +67,7 @@ export default function Letter() {
         </div>
       </article>
 
-      <MusicVault />
+      <MusicVault {...music} />
     </section>
   );
 }
