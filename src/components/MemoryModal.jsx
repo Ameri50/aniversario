@@ -64,7 +64,7 @@ export default function MemoryModal({ index, onClose, onNavigate }) {
         <div className="modal-media">
           <Photo
             day={memory.day}
-            alt={`Recuerdo de Louciana: ${memory.title}`}
+            alt={`Recuerdo de Lousiana: ${memory.title}`}
             eager
           />
           <span className="modal-media-tag">

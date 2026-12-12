@@ -88,7 +88,7 @@ export default function App() {
         </p>
 
         <p className="hero-script">Para</p>
-        <h1>Louciana</h1>
+        <h1>Lousiana</h1>
 
         <p className="hero-tagline">
           Veinte recuerdos, una carta y todo lo que todavía nos falta por
@@ -248,7 +248,7 @@ export default function App() {
         <span className="footer-heart" aria-hidden="true">
           <HeartIcon />
         </span>
-        <p>Hecho con amor para Louciana</p>
+        <p>Hecho con amor para Lousiana</p>
         <p className="footer-meta">Nuestro primer mes · 20 recuerdos</p>
       </footer>
 

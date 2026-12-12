@@ -1,38 +1,37 @@
-# Aniversario — Louciana
+# Aniversario — Lousiana
 
 Calendario de adviento romántico hecho en React + Vite para celebrar el primer
-mes con Louciana: 20 fotos, un texto largo y música.
+mes con Lousiana: 20 fotos, un texto largo y música.
 
 ## Qué incluye
 
 - 20 puertas tipo calendario de adviento que se abren en el orden que quieras.
+- Cada puerta muestra su foto desde el inicio, velada hasta que se abre.
 - Modal con foto, título y dedicatoria para cada recuerdo.
 - Progreso guardado en el navegador (localStorage).
-- Carta larga del primer mes en una sección aparte, con diseño de papel y sello.
-- Música: usa `public/musica.mp3` si existe; si no, genera un ambiente suave
-  con Web Audio (sin archivos ni derechos de autor).
+- Carta larga del primer mes con acróstico del nombre, en diseño de papel y sello.
+- Sección **Nuestra canción** para subir un audio; queda guardado en el
+  navegador (IndexedDB) y sobrevive a recargas.
+- Música ambiente: usa `public/musica.mp3` si existe; si no, genera un ambiente
+  suave con Web Audio (sin archivos ni derechos de autor).
 - Diseño responsive, animaciones suaves y soporte para `prefers-reduced-motion`.
 
-## Cómo agregar las 20 fotos
+## Cómo cambiar las 20 fotos
 
-Guarda las fotos en `public/fotos/` con estos nombres:
-
-```text
-01.jpg
-02.jpg
-...
-20.jpg
-```
+Las fotos ya están incluidas en `public/fotos/` como `01.jpg` … `20.jpg`.
+Para reemplazar alguna, guarda el nuevo archivo con el mismo nombre.
 
 También acepta `.jpeg`, `.png`, `.webp`, `.gif` y nombres sin cero (`1.jpg`).
 Si falta una foto, se muestra un marco elegante con un corazón, sin romper el
 diseño.
 
-## Cómo agregar música
+## Música
 
-Coloca tu canción en `public/musica.mp3`. Al tocar el botón **Música**, la app
-la reproduce en loop. Si el archivo no está, suena la música ambiente generada
-en el navegador.
+- **Nuestra canción**: al final de la carta, la sección permite subir un MP3,
+  M4A, WAV u OGG. El archivo se guarda en IndexedDB y se puede cambiar o quitar.
+- **Música ambiente**: coloca una canción en `public/musica.mp3` y el botón
+  **Música** la reproduce en loop. Si no existe, suena el ambiente generado en
+  el navegador.
 
 ## Desarrollo
 

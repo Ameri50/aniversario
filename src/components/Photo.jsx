@@ -18,7 +18,7 @@ export function PhotoPlaceholder({ day, compact = false, className = '' }) {
       className={`photo-placeholder${compact ? ' is-compact' : ''} ${className}`}
       style={{ '--h': HUES[day % HUES.length] }}
       role="img"
-      aria-label="Un espacio reservado para una foto de Louciana"
+      aria-label="Un espacio reservado para una foto de Lousiana"
     >
       <span className="pp-ring" aria-hidden="true" />
       <span className="pp-glow" aria-hidden="true" />

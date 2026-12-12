@@ -21,7 +21,7 @@ export const memories = [
     day: 4,
     title: 'Tu nombre',
     caption:
-      'Louciana: tres sílabas que ya suenan a casa. Me gusta decirlo, escribirlo y encontrarlo en medio de cualquier conversación.',
+      'Lousiana: tres sílabas que ya suenan a casa. Me gusta decirlo, escribirlo y encontrarlo en medio de cualquier conversación.',
   },
   {
     day: 5,
@@ -117,6 +117,6 @@ export const memories = [
     day: 20,
     title: 'Un mes de nosotros',
     caption:
-      'El primer capítulo de algo que quiero escribir contigo muy despacio. Gracias por este mes, Louciana. Vamos por muchos más.',
+      'El primer capítulo de algo que quiero escribir contigo muy despacio. Gracias por este mes, Lousiana. Vamos por muchos más.',
   },
 ];

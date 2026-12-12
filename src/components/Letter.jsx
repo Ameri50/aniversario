@@ -1,4 +1,5 @@
 import { letter } from '../data/letter.js';
+import MusicVault from './MusicVault.jsx';
 
 export default function Letter() {
   return (
@@ -24,8 +25,33 @@ export default function Letter() {
           ))}
         </div>
 
+        <div className="letter-acrostic">
+          <p className="letter-acrostic-intro">{letter.acrosticIntro}</p>
+          <p className="letter-acrostic-name">{letter.acrosticName}</p>
+          <p className="letter-acrostic-lead">{letter.acrosticLead}</p>
+
+          <ul className="acrostic-list">
+            {letter.acrostic.map((item, index) => (
+              <li className="acrostic-item" key={`${item.letter}-${index}`}>
+                <span className="acrostic-letter" aria-hidden="true">
+                  {item.letter}
+                </span>
+                <p>{item.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="letter-closing">
+          {letter.closing.map((paragraph) => (
+            <p key={paragraph.slice(0, 24)}>{paragraph}</p>
+          ))}
+        </div>
+
+        <p className="letter-note">{letter.finalNote}</p>
+        <p className="letter-declaration">{letter.declaration}</p>
+        <p className="letter-dedication">{letter.dedication}</p>
         <p className="letter-sign">{letter.signature}</p>
-        <p className="letter-ps">{letter.ps}</p>
 
         <div className="letter-seal" aria-hidden="true">
           <span>L</span>
@@ -40,6 +66,8 @@ export default function Letter() {
           </a>
         </div>
       </article>
+
+      <MusicVault />
     </section>
   );
 }
