@@ -156,11 +156,17 @@ export default function App() {
                       : `Abrir el recuerdo ${memory.day}`
                   }
                 >
+                  <span
+                    className={`door-media${isOpen ? '' : ' is-veiled'}`}
+                  >
+                    <Photo
+                      day={memory.day}
+                      alt={isOpen ? memory.title : ''}
+                      compact
+                    />
+                  </span>
                   {isOpen ? (
                     <>
-                      <span className="door-media">
-                        <Photo day={memory.day} alt={memory.title} compact />
-                      </span>
                       <span className="door-caption">
                         <span className="door-caption-num">{pad}</span>
                         <span className="door-caption-title">
