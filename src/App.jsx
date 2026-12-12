@@ -4,6 +4,7 @@ import Photo from './components/Photo.jsx';
 import MemoryModal from './components/MemoryModal.jsx';
 import Letter from './components/Letter.jsx';
 import MusicToggle from './components/MusicToggle.jsx';
+import ChatWidget from './components/ChatWidget.jsx';
 import Petals from './components/Petals.jsx';
 import usePageMusic from './hooks/usePageMusic.js';
 import useStoredSong from './hooks/useStoredSong.js';
@@ -99,7 +100,10 @@ export default function App() {
         </p>
 
         <p className="hero-script">Para</p>
-        <h1>Lousiana</h1>
+        <h1 className="hero-name">
+          <span className="hero-name-first">Lousiana</span>
+          <span className="hero-name-rest">Angheli Inga Santana</span>
+        </h1>
 
         <p className="hero-tagline">
           Veinte recuerdos, una carta y todo lo que todavía nos falta por
@@ -269,7 +273,7 @@ export default function App() {
         <span className="footer-heart" aria-hidden="true">
           <HeartIcon />
         </span>
-        <p>Hecho con amor para Lousiana</p>
+        <p>Hecho con amor para Lousiana Angheli Inga Santana</p>
         <p className="footer-meta">Nuestro primer mes · 20 recuerdos</p>
       </footer>
 
@@ -280,6 +284,8 @@ export default function App() {
           onNavigate={navigate}
         />
       )}
+
+      <ChatWidget />
     </div>
   );
 }

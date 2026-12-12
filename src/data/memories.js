@@ -21,7 +21,7 @@ export const memories = [
     day: 4,
     title: 'Tu nombre',
     caption:
-      'Lousiana: tres sílabas que ya suenan a casa. Me gusta decirlo, escribirlo y encontrarlo en medio de cualquier conversación, incluso cuando se me escapa sin querer. Suena a algo mío, a algo que elegí y que me eligió de vuelta. A veces lo repito en voz baja solo para escucharlo, como quien prueba una palabra nueva que le gusta. Y cada vez me gusta más.',
+      'Lousiana Angheli Inga Santana: un nombre largo que, sin embargo, ya suena a casa. Me gusta decirlo completo, escribirlo y encontrarlo en medio de cualquier conversación, incluso cuando se me escapa sin querer. Suena a algo mío, a algo que elegí y que me eligió de vuelta. A veces lo repito en voz baja solo para escucharlo, como quien prueba una palabra nueva que le gusta. Y cada vez me gusta más.',
   },
   {
     day: 5,
@@ -117,6 +117,6 @@ export const memories = [
     day: 20,
     title: 'Un mes de nosotros',
     caption:
-      'El primer capítulo de algo que quiero escribir contigo muy despacio. Gracias por este mes, Lousiana: por cada mensaje, cada risa y cada momento en el que elegiste quedarte. Sé que un mes es poco para todo lo que siento, pero es suficiente para saber que quiero más. Vamos por muchos más meses, por las fotos que faltan y por las canciones que todavía no son nuestras. Esto recién empieza, y me alegra que sea contigo.',
+      'El primer capítulo de algo que quiero escribir contigo muy despacio. Gracias por este mes, Lousiana Angheli Inga Santana: por cada mensaje, cada risa y cada momento en el que elegiste quedarte. Sé que un mes es poco para todo lo que siento, pero es suficiente para saber que quiero más. Vamos por muchos más meses, por las fotos que faltan y por las canciones que todavía no son nuestras. Esto recién empieza, y me alegra que sea contigo.',
   },
 ];

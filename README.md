@@ -1,7 +1,7 @@
-# Aniversario — Lousiana
+# Aniversario — Lousiana Angheli Inga Santana
 
 Calendario de adviento romántico hecho en React + Vite para celebrar el primer
-mes con Lousiana: 20 fotos, un texto largo y música.
+mes con Lousiana Angheli Inga Santana: 20 fotos, un texto largo y música.
 
 ## Qué incluye
 

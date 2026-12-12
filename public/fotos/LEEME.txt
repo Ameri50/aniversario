@@ -1,4 +1,4 @@
-Las 20 fotos de Lousiana ya estan colocadas: 01.jpg ... 20.jpg.
+Las 20 fotos de Lousiana Angheli Inga Santana ya estan colocadas: 01.jpg ... 20.jpg.
 
 Si quieres cambiar alguna, reemplaza el archivo manteniendo el mismo nombre.
 Acepta .jpg, .jpeg, .png, .webp y .gif (01.jpg, 02.jpg, ... 20.jpg).
