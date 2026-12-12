@@ -1641,7 +1641,7 @@ main {
   min-width: 0;
   overflow-y: auto;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   padding: clamp(26px, 4vw, 46px);
   background:
     radial-gradient(110% 70% at 100% 0%, rgba(227, 163, 174, 0.09), transparent 55%),
@@ -1705,6 +1705,7 @@ main {
 }
 
 .modal-caption {
+  white-space: pre-line;
   font-size: 0.92rem;
   line-height: 1.85;
   color: rgba(247, 239, 230, 0.68);
