@@ -1,0 +1,18 @@
+export const letter = {
+  eyebrow: 'Nuestro primer mes',
+  title: 'Una carta para ti',
+  salutation: 'Louciana:',
+  paragraphs: [
+    'Hay cosas que una no sabe que le faltaban hasta que aparecen. Contigo me pasó así. Hace un mes empezó todo con algo tan simple como hablar, y sin darme cuenta te fuiste volviendo mi parte favorita del día. No sé en qué momento exacto dejó de ser una conversación más y se convirtió en las ganas de contarte absolutamente todo: lo bueno, lo tonto, lo que me preocupa y lo que me hace reír solo para que te rías tú también.',
+    'Este primer mes me enseñó que el amor también vive en las cosas pequeñas. Vive en el “¿ya llegaste?”, en las notas de voz que escucho dos veces, en las fotos que mandas sin contexto y en las buenas noches que a veces se alargan hasta que uno de los dos se queda dormido. Vive en esos silencios que contigo no pesan, en las bromas que solo nosotros entendemos y en la tranquilidad rara y bonita de saber que estás.',
+    'Admiro muchas cosas de ti, Louciana. Admiro tu forma de ver el mundo, esa mezcla tuya de ternura y carácter que no se parece a nadie. Admiro que seas fuerte sin dejar de ser suave, que digas lo que sientes, que te rías con todo el cuerpo y que hasta en los días grises encuentres una razón para brillar. Y admiro, aunque suene cursi, la manera en que tu nombre ya me suena a casa.',
+    'Contigo aprendí que la felicidad no siempre llega en grande. A veces llega en un mensaje a media tarde, en un plan improvisado, en una canción que te recuerda a mí —o a mí a ti—, en un abrazo que dura cinco segundos más de lo necesario. A veces llega simplemente sabiendo que existes y que, de alguna manera, me elegiste.',
+    'Por eso hice este calendario. Veinte puertas, veinte pedacitos de nosotros. No están ordenados como una historia perfecta porque lo nuestro no necesita ser perfecto: necesita ser nuestro. Ábrelas cuando quieras, en el orden que quieras, un día a la vez o todas de golpe. Cada foto es una excusa para recordarte lo bonito que ha sido este mes y lo mucho que me gusta estar contigo. Y si algún día te levantas con el corazón un poquito cansado, abre una puerta cualquiera: ahí voy a estar yo, recordándote que eres mi lugar favorito.',
+    'No te voy a prometer un camino sin tropiezos, porque sería mentira. Lo que sí te prometo es intención: elegirte cada día, escucharte de verdad, cuidar lo nuestro como algo valioso, aprender de mis errores y celebrar tus logros como si fueran míos. Prometo seguir preguntando cómo estás y quedarme a escuchar la respuesta. Prometo seguir robándote sonrisas, cocinando contigo aunque quememos algo, bailando mal en la cocina y haciendo planes que después cambiemos mil veces.',
+    'Un mes es poco tiempo para todo lo que siento, pero es suficiente para saber que quiero más. Quiero más mañanas con tu “buenos días”. Más tardes de risas sin motivo. Más fotos que se acumulen en el carrete. Más viajes, más comidas favoritas, más canciones, más abrazos de esos que arreglan el día. Quiero conocerte en cada versión de ti que todavía no conozco y que tú conozcas cada parte de mí, incluso las que no son tan fáciles de mostrar.',
+    'Gracias por este mes, Louciana. Gracias por tu paciencia, por tu cariño, por tu risa y por dejarme entrar en tu mundo aunque yo llegué sin avisar. Gracias por hacer que lo ordinario se sienta especial. Y gracias, sobre todo, por ser tú.',
+    'Feliz primer mes, mi amor. Esto recién empieza.',
+  ],
+  signature: 'Con todo mi amor, siempre tuyo.',
+  ps: 'P.D. La puerta veintiuno siempre va a ser nuestra: la de todo lo que todavía nos falta por vivir.',
+};
